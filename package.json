@@ -1,0 +1,34 @@
+{
+  "name": "student_portfolio",
+  "version": "1.0.0",
+  "description": "Student portfolio website for MSEC",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",
+    "build": "cd frontend && npm run build",
+    "frontend": "cd frontend && npm run dev",
+    "backend": "cd backend && npm run dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/srlog/msec_hub.git"
+  },
+  "author": "Srinivasan L",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/srlog/msec_hub/issues"
+  },
+  "homepage": "https://github.com/srlog/msec_hub#readme",
+  "dependencies": {
+    "@heroicons/react": "^2.2.0",
+    "@radix-ui/react-tabs": "^1.1.4",
+    "concurrently": "^9.1.2",
+    "date-fns": "^4.1.0",
+    "framer-motion": "^12.6.5",
+    "react-circular-progressbar": "^2.2.0",
+    "react-countup": "^6.5.3",
+    "react-markdown": "^10.1.0",
+    "recharts": "^2.15.2"
+  }
+}
